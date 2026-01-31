@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio Odontológico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Consultorio Odontológico</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Inicio -->
+    <section id="inicio" class="hero">
+        <h2>Cuidamos tu sonrisa con profesionalismo y tecnología</h2>
+        <p>Atención odontológica integral para toda la familia</p>
+        <button onclick="agendarCita()">Agenda tu cita</button>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="section">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            Somos un consultorio odontológico comprometido con la salud y estética dental,
+            ofreciendo tratamientos personalizados con tecnología de vanguardia y un
+            equipo altamente capacitado.
+        </p>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section services">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>🦷 Odontología General</li>
+            <li>😁 Ortodoncia</li>
+            <li>✨ Estética Dental</li>
+            <li>🪥 Periodoncia</li>
+            <li>🧠 Endodoncia</li>
+            <li>🏥 Cirugía Maxilofacial</li>
+        </ul>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section contact">
+        <h2>Contacto</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="tel" placeholder="Teléfono" required>
+            <textarea placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <p class="mensaje" id="mensajeConfirmacion"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Consultorio Odontológico | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
